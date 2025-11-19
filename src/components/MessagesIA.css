@@ -1,0 +1,97 @@
+.messages-container {
+  height: 90%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 20px 10px 10px 10px;
+  scroll-behavior: auto;
+  overflow: overlay;
+  overflow-y: scroll;
+}
+
+.input-container {
+  height: 10%;
+  display: flex;
+  align-items: center;
+  /* padding: 10px; */
+  /* border-top: 1px solid #ccc; */
+}
+
+ion-input {
+  padding: 0 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  text-align: left;
+}
+
+.native-input {
+  width: 100%;
+  border: none;
+  outline: none;
+  padding: 12px;
+  font-size: 16px;
+  background: transparent;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  text-align: left;
+}
+
+ion-button {
+  margin-left: 10px;
+  --background: #007bff;
+  --color: white;
+}
+
+.input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.input-wrapper ion-input {
+  --padding-end: 2.5rem;
+  --padding-start: 1.5rem;
+  /* laisse la place pour l'icône */
+}
+
+.input-icon {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  cursor: pointer;
+  /* rend l’icône cliquable */
+  pointer-events: auto;
+  /* permet de recevoir les clics */
+  font-size: 20px;
+  opacity: 0.6;
+}
+
+.input-send-button {
+  position: absolute;
+  right: 0.5rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  padding: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 3;
+  /* assure le clic passe sur le bouton */
+}
+
+.input-send-button ion-icon {
+  font-size: 24px;
+  color: #007bff;
+  /* augmente la taille */
+}
+
+/* Optionnel : style de hover/focus */
+.input-send-button:focus,
+.input-send-button:hover {
+  outline: none;
+  opacity: 0.95;
+}

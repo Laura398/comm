@@ -1,22 +1,27 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
-import './Tab2.css';
+import {
+  IonContent,
+  IonHeader,
+  IonPage,
+  IonTitle,
+  IonToolbar,
+} from "@ionic/react";
+import "./Tab2.css";
+import MessagesIA from "../components/MessagesIA";
+import MessagesIAList from "../components/MessagesIAList";
+import { useState } from "react";
 
 const Tab2: React.FC = () => {
+  const [isList, setIsList] = useState(true);
+  const [id, setId] = useState("0");
+
   return (
     <IonPage>
-      <IonHeader>
-        <IonToolbar>
-          <IonTitle>Tab 2</IonTitle>
-        </IonToolbar>
-      </IonHeader>
       <IonContent fullscreen>
-        <IonHeader collapse="condense">
-          <IonToolbar>
-            <IonTitle size="large">Tab 2</IonTitle>
-          </IonToolbar>
-        </IonHeader>
-        <ExploreContainer name="Tab 2 page" />
+        {isList ? (
+          <MessagesIAList setIsList={setIsList} setId={setId} />
+        ) : (
+          <MessagesIA id={id} setIsList={setIsList} setId={setId} />
+        )}
       </IonContent>
     </IonPage>
   );

@@ -1,2 +1,39 @@
 /* For information on how to create your own theme, please refer to:
 http://ionicframework.com/docs/theming/ */
+
+html,
+body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+  --ion-background-color: #f5f4f0;
+  --ion-text-color: #333333;
+}
+
+.message {
+  max-width: 60vw;
+  margin-top: 15px;
+  margin-bottom: 15px;
+  padding: 0.5rem 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  background-color: white;
+  color: black;
+}
+
+.bot {
+  margin-left: 5vw;
+  background-color: #e0e0e0;
+  border-radius: 1rem 1rem 1rem 0;
+}
+
+.user {
+  margin-right: 5vw;
+  background-color: #007bff;
+  color: white;
+  border-radius: 1rem 1rem 0 1rem;
+  margin-right: 5vw;
+  margin-left: auto;
+}
